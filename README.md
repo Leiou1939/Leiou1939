@@ -31,9 +31,16 @@
 
 ## ◈ Competitive programming
 
-<a href="https://qoj.ac/user/profile/LeiouN1nete9n"><img src="https://img.shields.io/badge/QOJ-LeiouN1nete9n-171525?style=for-the-badge&logoColor=00DCCB" alt="QOJ profile" /></a>
+<p>
+  <a href="https://qoj.ac/user/profile/LeiouN1nete9n"><img src="https://img.shields.io/badge/QOJ-LeiouN1nete9n-171525?style=for-the-badge&color=171525" alt="QOJ" /></a>
+  <a href="https://www.luogu.com.cn/user/2345009"><img src="https://img.shields.io/badge/洛谷-2345009-171525?style=for-the-badge" alt="洛谷" /></a>
+</p>
 
-[查看我的 QOJ 主页](https://qoj.ac/user/profile/LeiouN1nete9n)
+## ◈ Star radar
+
+<!-- stars:start -->
+<a href="https://github.com/Leiou1939?tab=stars">⭐ GitHub Star 收藏</a>
+<!-- stars:end -->
 
 ## ◈ Project
 
