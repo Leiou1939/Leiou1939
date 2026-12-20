@@ -1,89 +1,50 @@
-```markdown
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090B16,50:17102E,100:090B16&height=210&text=LEIOU&fontSize=82&fontColor=BD93F9&animation=twinkling&fontAlignY=55" />
+<img width="100%" src="./glitch.svg" alt="LeiouN1nete9n · Digital signal" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=800&color=00F5D4&center=true&vCenter=true&width=600&lines=%5B+SYSTEM+ONLINE+%5D;Python+%2B+C%2B%2B;Initializing+new+ideas...;Hello%2C+World." alt="Animated terminal text" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=00DCCB&center=true&vCenter=true&width=480&lines=%3E+Hello%2C+World!;%3E+Python+%7C+C%2B%2B;%3E+Learning+in+progress..." alt="Animated introduction" />
 
 </div>
 
----
+## ◈ About me
 
-## `01 / ABOUT`
+你好，我是 **Leiou**。目前主要学习 Python 和 C++，喜欢编程、探索算法和动手做项目。
 
-```python
-class Leiou:
-    def __init__(self):
-        self.name = "Leiou"
-        self.languages = ["Python", "C++"]
-        self.mode = "Learning"
-        self.interests = ["Programming", "Creative Coding"]
+```cpp
+#include <iostream>
 
-    def run(self):
-        while True:
-            self.learn()
-            self.create()
+int main() {
+    std::cout << "Hello, World!\n";
+    return 0;
+}
 ```
 
-你好，我是 **Leiou**。
+## ◈ Languages
 
-主要学习 Python 和 C++，喜欢用代码实现想法，持续积累编程经验。
+<p>
+  <img src="https://img.shields.io/badge/Python-171525?style=for-the-badge&logo=python&logoColor=00DCCB" alt="Python" />
+  <img src="https://img.shields.io/badge/C%2B%2B-171525?style=for-the-badge&logo=cplusplus&logoColor=BD93F9" alt="C++" />
+</p>
+
+## ◈ Currently learning
+
+- **Python** · 脚本与项目实践
+- **C++** · 语言基础与程序设计
+- **Algorithms** · 算法与数据结构
+
+## ◈ Project
+
+**[BetterTimetable](https://github.com/Leiou1939/BetterTimetable)**  
+课程表相关项目。
 
 ---
-
-## `02 / TECH STACK`
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-11111B?style=for-the-badge&logo=python&logoColor=00F5D4" />
-<img src="https://img.shields.io/badge/C%2B%2B-11111B?style=for-the-badge&logo=cplusplus&logoColor=BD93F9" />
-
-</div>
-
-| Language | Focus |
-| :--- | :--- |
-| 🐍 **Python** | 自动化、脚本与项目开发 |
-| ⚙️ **C++** | 语言基础、算法与程序设计 |
-
----
-
-## `03 / CURRENT SESSION`
-
-```text
-┌─────────────────────────────────────────┐
-│  LEIOU.OS                         v1.0  │
-├─────────────────────────────────────────┤
-│  [●] Python       Learning              │
-│  [●] C++          Learning              │
-│  [●] Algorithms   Exploring             │
-│  [●] Projects     Building              │
-└─────────────────────────────────────────┘
-```
-
----
-
-## `04 / PROJECTS`
-
-- [BetterTimetable](https://github.com/Leiou1939/BetterTimetable) · 课程表项目
-
----
-
-## `05 / CONTACT`
-
-<div align="center">
-
-<a href="https://github.com/Leiou1939">
-  <img src="https://img.shields.io/badge/GitHub-11111B?style=for-the-badge&logo=github&logoColor=BD93F9" />
-</a>
-<a href="https://space.bilibili.com/509965607/">
-  <img src="https://img.shields.io/badge/Bilibili-11111B?style=for-the-badge&logo=bilibili&logoColor=FF79C6" />
-</a>
+<a href="https://space.bilibili.com/509965607/"><img src="https://img.shields.io/badge/Bilibili-171525?style=flat-square&logo=bilibili&logoColor=FF79C6" alt="Bilibili" /></a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090B16,50:2B164A,100:090B16&height=80&section=footer" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2500&pause=1000&color=BD93F9&center=true&vCenter=true&width=400&lines=%3E+Session+complete.;%3E+Thanks+for+visiting." alt="Animated footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:10101c,50:30204d,100:10101c&height=55&section=footer" alt="" />
 
 </div>
-```****
