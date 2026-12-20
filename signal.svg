@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150">
+<defs>
+  <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#25143b"/></linearGradient>
+  <linearGradient id="wave"><stop stop-color="#00ddcb"/><stop offset="1" stop-color="#bd93f9"/></linearGradient>
+  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#b7a3ff" stroke-opacity=".12"/></pattern>
+  <clipPath id="window"><rect x="350" y="25" width="520" height="100" rx="8"/></clipPath>
+</defs>
+<rect x="1" y="1" width="898" height="148" rx="14" fill="url(#panel)" stroke="#574575"/>
+<rect x="1" y="1" width="898" height="148" rx="14" fill="url(#grid)"/>
+<g font-family="monospace">
+  <text x="28" y="42" fill="#00ddcb" font-size="14" letter-spacing="2">● LIVE SIGNAL</text>
+  <text x="28" y="77" fill="#e5dbff" font-size="25" font-weight="bold">CODE FREQUENCY</text>
+  <text x="28" y="109" fill="#a99ac6" font-size="14">PYTHON / C++ / ALGORITHMS</text>
+</g>
+<g clip-path="url(#window)">
+  <path d="M350 75H870" stroke="#7e70a4" stroke-opacity=".5" stroke-dasharray="4 5"/>
+  <g fill="none" stroke="url(#wave)" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M300 75 L320 75 335 65 350 85 365 43 380 108 395 55 410 91 425 68 440 75 460 75 475 65 490 85 505 43 520 108 535 55 550 91 565 68 580 75 600 75 615 65 630 85 645 43 660 108 675 55 690 91 705 68 720 75 740 75 755 65 770 85 785 43 800 108 815 55 830 91 845 68 860 75 880 75 895 65 910 85 925 43 940 108 955 55 970 91 985 68 1000 75">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-140 0" dur="2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</g>
+</svg>

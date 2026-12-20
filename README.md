@@ -8,16 +8,7 @@
 
 ## ◈ About me
 
-你好，我是 **Leiou**。目前主要学习 Python 和 C++，喜欢编程、探索算法和动手做项目。
-
-```cpp
-#include <iostream>
-
-int main() {
-    std::cout << "Hello, World!\n";
-    return 0;
-}
-```
+你好，我是 **LeiouN1nete9n**。目前主要学习 Python 和 C++，喜欢编程、探索算法和动手做项目。
 
 ## ◈ Languages
 
@@ -31,6 +22,18 @@ int main() {
 - **Python** · 脚本与项目实践
 - **C++** · 语言基础与程序设计
 - **Algorithms** · 算法与数据结构
+
+<div align="center">
+
+<img width="100%" src="./signal.svg" alt="Animated digital signal and programming panel" />
+
+</div>
+
+## ◈ Competitive programming
+
+<a href="https://qoj.ac/user/profile/LeiouN1nete9n"><img src="https://img.shields.io/badge/QOJ-LeiouN1nete9n-171525?style=for-the-badge&logoColor=00DCCB" alt="QOJ profile" /></a>
+
+[查看我的 QOJ 主页](https://qoj.ac/user/profile/LeiouN1nete9n)
 
 ## ◈ Project
 
