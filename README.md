@@ -39,7 +39,14 @@
 ## ◈ Star radar
 
 <!-- stars:start -->
-<a href="https://github.com/Leiou1939?tab=stars">⭐ GitHub Star 收藏</a>
+
+| Repository | Language |
+| :--- | :--- |
+| [jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days) | Jupyter Notebook |
+| [jmcerrejon/PiKISS](https://github.com/jmcerrejon/PiKISS) | Shell |
+| [babysor/MockingBird](https://github.com/babysor/MockingBird) | Python |
+| [AndrewBelt/hack.chat](https://github.com/AndrewBelt/hack.chat) | JavaScript |
+
 <!-- stars:end -->
 
 ## ◈ Project
