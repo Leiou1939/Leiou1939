@@ -8,7 +8,7 @@
 
 ## ◈ About me
 
-你好，我是 **LeiouN1nete9n**。目前主要学习 Python 和 C++，喜欢编程、探索算法和动手做项目。
+我是 **LeiouN1nete9n**，在读大学生。目前主要学习 Python 和 C++，喜欢编程、探索算法和动手做项目。
 
 ## ◈ Languages
 
