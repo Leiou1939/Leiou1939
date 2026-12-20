@@ -1,76 +1,89 @@
+```markdown
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=200&section=header&text=Leiou&fontSize=70&fontColor=ffffff&animation=fadeIn" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090B16,50:17102E,100:090B16&height=210&text=LEIOU&fontSize=82&fontColor=BD93F9&animation=twinkling&fontAlignY=55" />
 
-<a href="https://github.com/Leiou1939">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Leiou+%F0%9F%91%8B;Web+Developer+in+Progress;Always+Learning+Something+New" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=800&color=00F5D4&center=true&vCenter=true&width=600&lines=%5B+SYSTEM+ONLINE+%5D;Python+%2B+C%2B%2B;Initializing+new+ideas...;Hello%2C+World." alt="Animated terminal text" />
 
 </div>
-
-## 🌌 关于我
-
-- 👋 你好，我是 **Leiou**
-- 🌱 目前正在学习 Web 开发
-- 🎨 喜欢设计个人网站和有趣的交互效果
-- 🎮 对游戏、音乐和数字创作感兴趣
-- ✨ 保持好奇，持续创造
-
-## 💻 开发技术
-
-### Web 开发
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
-
-### 开发工具
-
-<p>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
-
-## 🚀 我的项目
-
-| 项目 | 介绍 |
-| :--- | :--- |
-| [🌐 个人网站](https://github.com/Leiou1939/Leiou404.github.io) | 我的个人博客与网站 |
-| [📅 BetterTimetable](https://github.com/Leiou1939/BetterTimetable) | 课程表相关项目 |
-
-## 🎮 一点小彩蛋
-
-<div align="center">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="Coding animation" />
-
-<br/>
-
-**Code · Create · Learn**
-
-</div>
-
-## 📬 找到我
-
-<p>
-  <a href="https://github.com/Leiou1939">
-    <img src="https://img.shields.io/badge/GitHub-Leiou1939-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  <a href="https://space.bilibili.com/509965607/">
-    <img src="https://img.shields.io/badge/Bilibili-我的空间-FB7299?style=flat-square&logo=bilibili&logoColor=white" />
-  </a>
-</p>
 
 ---
 
+## `01 / ABOUT`
+
+```python
+class Leiou:
+    def __init__(self):
+        self.name = "Leiou"
+        self.languages = ["Python", "C++"]
+        self.mode = "Learning"
+        self.interests = ["Programming", "Creative Coding"]
+
+    def run(self):
+        while True:
+            self.learn()
+            self.create()
+```
+
+你好，我是 **Leiou**。
+
+主要学习 Python 和 C++，喜欢用代码实现想法，持续积累编程经验。
+
+---
+
+## `02 / TECH STACK`
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=110&section=footer" width="100%" />
-
-**Thanks for visiting! 💜**
+<img src="https://img.shields.io/badge/Python-11111B?style=for-the-badge&logo=python&logoColor=00F5D4" />
+<img src="https://img.shields.io/badge/C%2B%2B-11111B?style=for-the-badge&logo=cplusplus&logoColor=BD93F9" />
 
 </div>
+
+| Language | Focus |
+| :--- | :--- |
+| 🐍 **Python** | 自动化、脚本与项目开发 |
+| ⚙️ **C++** | 语言基础、算法与程序设计 |
+
+---
+
+## `03 / CURRENT SESSION`
+
+```text
+┌─────────────────────────────────────────┐
+│  LEIOU.OS                         v1.0  │
+├─────────────────────────────────────────┤
+│  [●] Python       Learning              │
+│  [●] C++          Learning              │
+│  [●] Algorithms   Exploring             │
+│  [●] Projects     Building              │
+└─────────────────────────────────────────┘
 ```
+
+---
+
+## `04 / PROJECTS`
+
+- [BetterTimetable](https://github.com/Leiou1939/BetterTimetable) · 课程表项目
+
+---
+
+## `05 / CONTACT`
+
+<div align="center">
+
+<a href="https://github.com/Leiou1939">
+  <img src="https://img.shields.io/badge/GitHub-11111B?style=for-the-badge&logo=github&logoColor=BD93F9" />
+</a>
+<a href="https://space.bilibili.com/509965607/">
+  <img src="https://img.shields.io/badge/Bilibili-11111B?style=for-the-badge&logo=bilibili&logoColor=FF79C6" />
+</a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:090B16,50:2B164A,100:090B16&height=80&section=footer" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2500&pause=1000&color=BD93F9&center=true&vCenter=true&width=400&lines=%3E+Session+complete.;%3E+Thanks+for+visiting." alt="Animated footer" />
+
+</div>
+```****
