@@ -1,39 +1,76 @@
-# 👋 Hi，我是 Leiou
+<div align="center">
 
-> 保持好奇，持续学习，创造有趣的东西。
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=200&section=header&text=Leiou&fontSize=70&fontColor=ffffff&animation=fadeIn" width="100%" />
 
-## 🌟 关于我
+<a href="https://github.com/Leiou1939">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Leiou+%F0%9F%91%8B;Web+Developer+in+Progress;Always+Learning+Something+New" alt="Typing SVG" />
+</a>
 
-- 🌱 正在学习 Web 前端开发
-- 💻 喜欢折腾代码和个人网站
-- 🚀 正在积累自己的开发项目
-- 📚 记录学习过程与技术心得
-- 🎮 热爱游戏与数字创作
+</div>
 
-## 🛠️ 技术栈
+## 🌌 关于我
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+- 👋 你好，我是 **Leiou**
+- 🌱 目前正在学习 Web 开发
+- 🎨 喜欢设计个人网站和有趣的交互效果
+- 🎮 对游戏、音乐和数字创作感兴趣
+- ✨ 保持好奇，持续创造
+
+## 💻 开发技术
+
+### Web 开发
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
+
+### 开发工具
+
+<p>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
 
 ## 🚀 我的项目
 
-- [个人主页](https://github.com/Leiou1939/Leiou404.github.io)
-- [BetterTimetable](https://github.com/Leiou1939/BetterTimetable)
+| 项目 | 介绍 |
+| :--- | :--- |
+| [🌐 个人网站](https://github.com/Leiou1939/Leiou404.github.io) | 我的个人博客与网站 |
+| [📅 BetterTimetable](https://github.com/Leiou1939/BetterTimetable) | 课程表相关项目 |
 
-## 📊 GitHub 统计
+## 🎮 一点小彩蛋
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Leiou1939&show_icons=true&theme=tokyonight)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Leiou1939&layout=compact&theme=tokyonight)
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="Coding animation" />
 
-## 📫 联系我
+<br/>
 
-- GitHub：[@Leiou1939](https://github.com/Leiou1939)
-- Bilibili：[我的空间](https://space.bilibili.com/509965607/)
+**Code · Create · Learn**
+
+</div>
+
+## 📬 找到我
+
+<p>
+  <a href="https://github.com/Leiou1939">
+    <img src="https://img.shields.io/badge/GitHub-Leiou1939-181717?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  <a href="https://space.bilibili.com/509965607/">
+    <img src="https://img.shields.io/badge/Bilibili-我的空间-FB7299?style=flat-square&logo=bilibili&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-⭐ 感谢你访问我的主页！
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=110&section=footer" width="100%" />
+
+**Thanks for visiting! 💜**
+
+</div>
+```
