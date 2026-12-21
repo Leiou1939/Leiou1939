@@ -42,10 +42,10 @@
 
 | Repository | Language |
 | :--- | :--- |
-| [jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days) | Jupyter Notebook |
-| [jmcerrejon/PiKISS](https://github.com/jmcerrejon/PiKISS) | Shell |
+| [PointCloudLibrary/pcl](https://github.com/PointCloudLibrary/pcl) | C++ |
 | [babysor/MockingBird](https://github.com/babysor/MockingBird) | Python |
-| [AndrewBelt/hack.chat](https://github.com/AndrewBelt/hack.chat) | JavaScript |
+| [jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days) | Jupyter Notebook |
+| [PojavLauncherTeam/PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher) | Java |
 
 <!-- stars:end -->
 
