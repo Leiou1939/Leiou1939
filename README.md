@@ -42,10 +42,10 @@
 
 | Repository | Language |
 | :--- | :--- |
-| [PointCloudLibrary/pcl](https://github.com/PointCloudLibrary/pcl) | C++ |
-| [babysor/MockingBird](https://github.com/babysor/MockingBird) | Python |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python |
+| [chatboxai/chatbox](https://github.com/chatboxai/chatbox) | TypeScript |
+| [Leiou1939/BetterTimetable](https://github.com/Leiou1939/BetterTimetable) | Kotlin |
 | [jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days) | Jupyter Notebook |
-| [PojavLauncherTeam/PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher) | Java |
 
 <!-- stars:end -->
 
