@@ -42,10 +42,10 @@
 
 | Repository | Language |
 | :--- | :--- |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python |
+| [wangyw15/CeVIOActivator](https://github.com/wangyw15/CeVIOActivator) | C# |
+| [gkd-kit/gkd](https://github.com/gkd-kit/gkd) | Kotlin |
 | [chatboxai/chatbox](https://github.com/chatboxai/chatbox) | TypeScript |
-| [Leiou1939/BetterTimetable](https://github.com/Leiou1939/BetterTimetable) | Kotlin |
-| [jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days) | Jupyter Notebook |
+| [PojavLauncherTeam/PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher) | Java |
 
 <!-- stars:end -->
 
