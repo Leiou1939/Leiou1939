@@ -42,10 +42,10 @@
 
 | Repository | Language |
 | :--- | :--- |
-| [wangyw15/CeVIOActivator](https://github.com/wangyw15/CeVIOActivator) | C# |
-| [gkd-kit/gkd](https://github.com/gkd-kit/gkd) | Kotlin |
+| [openvpi/DiffSinger](https://github.com/openvpi/DiffSinger) | Python |
 | [chatboxai/chatbox](https://github.com/chatboxai/chatbox) | TypeScript |
-| [PojavLauncherTeam/PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher) | Java |
+| [gkd-kit/gkd](https://github.com/gkd-kit/gkd) | Kotlin |
+| [Light-City/CPlusPlusThings](https://github.com/Light-City/CPlusPlusThings) | C++ |
 
 <!-- stars:end -->
 
