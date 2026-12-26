@@ -42,9 +42,9 @@
 
 | Repository | Language |
 | :--- | :--- |
-| [openvpi/DiffSinger](https://github.com/openvpi/DiffSinger) | Python |
-| [chatboxai/chatbox](https://github.com/chatboxai/chatbox) | TypeScript |
 | [gkd-kit/gkd](https://github.com/gkd-kit/gkd) | Kotlin |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python |
+| [the-shop/mitnc](https://github.com/the-shop/mitnc) | — |
 | [Light-City/CPlusPlusThings](https://github.com/Light-City/CPlusPlusThings) | C++ |
 
 <!-- stars:end -->
