@@ -42,10 +42,10 @@
 
 | Repository | Language |
 | :--- | :--- |
-| [gkd-kit/gkd](https://github.com/gkd-kit/gkd) | Kotlin |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python |
-| [the-shop/mitnc](https://github.com/the-shop/mitnc) | — |
+| [chatboxai/chatbox](https://github.com/chatboxai/chatbox) | TypeScript |
 | [Light-City/CPlusPlusThings](https://github.com/Light-City/CPlusPlusThings) | C++ |
+| [AndrewBelt/hack.chat](https://github.com/AndrewBelt/hack.chat) | JavaScript |
+| [the-shop/mitnc](https://github.com/the-shop/mitnc) | — |
 
 <!-- stars:end -->
 
