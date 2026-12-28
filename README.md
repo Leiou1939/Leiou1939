@@ -43,9 +43,9 @@
 | Repository | Language |
 | :--- | :--- |
 | [chatboxai/chatbox](https://github.com/chatboxai/chatbox) | TypeScript |
+| [openvpi/DiffSinger](https://github.com/openvpi/DiffSinger) | Python |
+| [jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days) | Jupyter Notebook |
 | [Light-City/CPlusPlusThings](https://github.com/Light-City/CPlusPlusThings) | C++ |
-| [AndrewBelt/hack.chat](https://github.com/AndrewBelt/hack.chat) | JavaScript |
-| [the-shop/mitnc](https://github.com/the-shop/mitnc) | — |
 
 <!-- stars:end -->
 
