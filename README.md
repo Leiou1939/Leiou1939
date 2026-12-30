@@ -42,10 +42,10 @@
 
 | Repository | Language |
 | :--- | :--- |
-| [wangyw15/CeVIOActivator](https://github.com/wangyw15/CeVIOActivator) | C# |
-| [jmcerrejon/PiKISS](https://github.com/jmcerrejon/PiKISS) | Shell |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python |
-| [chatboxai/chatbox](https://github.com/chatboxai/chatbox) | TypeScript |
+| [PointCloudLibrary/pcl](https://github.com/PointCloudLibrary/pcl) | C++ |
+| [jackfrued/Python-100-Days](https://github.com/jackfrued/Python-100-Days) | Jupyter Notebook |
+| [AndrewBelt/hack.chat](https://github.com/AndrewBelt/hack.chat) | JavaScript |
+| [the-shop/mitnc](https://github.com/the-shop/mitnc) | — |
 
 <!-- stars:end -->
 
