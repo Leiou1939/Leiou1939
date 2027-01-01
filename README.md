@@ -42,10 +42,10 @@
 
 | Repository | Language |
 | :--- | :--- |
-| [wangyw15/CeVIOActivator](https://github.com/wangyw15/CeVIOActivator) | C# |
 | [openvpi/DiffSinger](https://github.com/openvpi/DiffSinger) | Python |
-| [AndrewBelt/hack.chat](https://github.com/AndrewBelt/hack.chat) | JavaScript |
-| [babysor/UniversalThroat](https://github.com/babysor/UniversalThroat) | Rust |
+| [Leiou1939/BetterTimetable](https://github.com/Leiou1939/BetterTimetable) | Kotlin |
+| [the-shop/mitnc](https://github.com/the-shop/mitnc) | — |
+| [chatboxai/chatbox](https://github.com/chatboxai/chatbox) | TypeScript |
 
 <!-- stars:end -->
 
