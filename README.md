@@ -42,10 +42,10 @@
 
 | Repository | Language |
 | :--- | :--- |
-| [openvpi/DiffSinger](https://github.com/openvpi/DiffSinger) | Python |
+| [PointCloudLibrary/pcl](https://github.com/PointCloudLibrary/pcl) | C++ |
+| [Light-City/CPlusPlusThings](https://github.com/Light-City/CPlusPlusThings) | C++ |
 | [Leiou1939/BetterTimetable](https://github.com/Leiou1939/BetterTimetable) | Kotlin |
-| [the-shop/mitnc](https://github.com/the-shop/mitnc) | — |
-| [chatboxai/chatbox](https://github.com/chatboxai/chatbox) | TypeScript |
+| [babysor/UniThroat](https://github.com/babysor/UniThroat) | Rust |
 
 <!-- stars:end -->
 
